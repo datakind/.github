@@ -68,6 +68,10 @@ Some branch definitions:
 - **release-\***: branches for release versions.  
 - **hotfix-\***: branches for production or release fixes.
 
+#### Trunk-based repos
+
+Repos without a `develop` branch use trunk-based development. Branch from `main` as `<type>/short-description`, where `<type>` is the conventional commit type (for example `feat/new-login-page`), and open the pull request into `main`. Pull requests are squash-merged. Releases are automated, so don't create `release/*` or `hotfix/*` branches.
+
 ### Branch Protection Rules
 
 The following rules are enforced in GitHub for all DataKind repositories for products that are under SOC2 compliance:
